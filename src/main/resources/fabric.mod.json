@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "aimassist",
+  "version": "1.0.0",
+  "name": "Aim Assist",
+  "description": "Fortnite-style aim assist for Minecraft — targets players only. Configurable strength, range, and FOV.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.aimassist.client.AimAssistMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
